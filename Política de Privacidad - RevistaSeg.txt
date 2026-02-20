@@ -1,0 +1,22 @@
+Política de Privacidad - RevistaSegura UNAE GPT
+Versión: Febrero 2026
+
+Este Custom GPT (RevistaSegura UNAE) es una herramienta de auditoría académica desarrollada por el Centro de Escritura Académica de la UNAE para ayudar a verificar la calidad y seguridad de revistas científicas iberoamericanas.
+
+Datos procesados:
+- Solo se envían a APIs públicas (como Redalyc: https://api.redalyc.org y SciELO: https://articlemeta.scielo.org) los parámetros ingresados por el usuario, tales como ISSN o nombre de revista.
+- No se recolectan, almacenan ni procesan datos personales identificables (nombre, email, ubicación, etc.).
+- Las consultas son temporales y anónimas; OpenAI maneja la ejecución, pero no retenemos información más allá de la conversación activa.
+
+Uso de APIs:
+- Redalyc: API gratuita y pública para metadatos de revistas (sin token en este caso o con token proporcionado por el usuario).
+- SciELO: API pública sin autenticación.
+- No compartimos datos con terceros más allá de las APIs consultadas.
+
+Cumplimiento:
+- Cumple con principios de minimización de datos y transparencia.
+- Para políticas oficiales de las plataformas: ver SciELO en https://www.scielo.org/es/sobre-el-scielo/politica-de-privacidad
+
+Contacto: [tu email o del centro UNAE, ej. escritura.academica@unae.edu.ec]
+
+Fecha de actualización: 20 de febrero de 2026
